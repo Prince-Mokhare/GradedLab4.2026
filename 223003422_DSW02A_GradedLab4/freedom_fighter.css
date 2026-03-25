@@ -1,0 +1,51 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.pics,
+.favourites{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:"";
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.pics img,
+.favourites img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    cursor: pointer;
+    padding: 5px;
+    background: #fff;
+    border: 1px solid #ccc;
+    transition: transform 0.2s ease, border 0.2s ease;
+}
+
+.pics img:hover,
+.favourites img:hover{
+    border: 1px solid #000;
+}
+
+.selected{
+    border: 3px solid rgb(25, 22, 198);
+}
+
+h2{
+    margin-top: 20px;
+}
+
+.actions{
+    margin-top: 10px;
+}
+
+.actions li{
+    margin-bottom: 5px;
+}
+
+.remaining{
+    font-weight: bold;
+    margin-top: 10px;
+}
